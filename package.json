@@ -1,0 +1,13 @@
+{
+  "name": "jiwen-qi",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@clarashafiq/jiwen": "latest",
+    "node-fetch": "^3.3.2",
+    "dotenv": "^16.4.5"
+  }
+}
